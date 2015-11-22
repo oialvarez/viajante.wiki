@@ -1,18 +1,20 @@
-Los merge a development deben ir acompañados de un issue que describa la funcionalidad y que provea informacion util en el desarrollo.
-La nomenclatura del Issue se compone por dos partes concatenadas. La primera parte debe hacer referencia al componente o modulo que se esta modificando, la segunda detalla la funcionalidad que se implementa.
+Los merge a development deben ir acompañados de un issue que describa la funcionalidad y que provea información útil en el desarrollo.
+La nomenclatura del Issue se compone por dos partes concatenadas. La primera parte debe hacer referencia al componente o módulo que se esta modificando, la segunda detalla la funcionalidad que se implementa.
 
 Por ejemplo:
 * Perfilamiento - Proveedores
 * Perfilamiento - Viajante
-* Mantenedor de atractivos - Agregar Modulo
-* Mantenedor de atractivos - Formulario Busqueda
+* Mantenedor de atractivos - Agregar Módulo
+* Mantenedor de atractivos - Formulario Búsqueda
 
-El nombre de los branch deberia seguir la siguienten convencion:
+El nombre de los branch debería seguir la siguiente convención:
 
-viajante-#issue-descripcion-corta
+[componente|módulo]/#issue-descripcion-corta
 
 Por ejemplo:
 
-viajante-43-mant-atr-form-busq
+perfilamiento/43-proveedores
 
-Para cerrar un issue se debe adjuntar el link al pull request correspondiente
+Para cerrar un issue se debe adjuntar el link al pull request correspondiente.
+
+Finalmente, se debe borrar la branch luego de hacer un merge.
